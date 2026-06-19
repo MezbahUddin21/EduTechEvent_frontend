@@ -1,0 +1,66 @@
+# Frontend .gitignore
+
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production.local
+
+# Production build
+/dist
+/build
+dist/
+
+# Testing
+/coverage
+.nyc_output/
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.iml
+.history/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Vite
+.vite/
+
+# Cache
+.eslintcache
+.prettiercache
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Editor backups
+*.bak
+*.swp
+
+# Node inspector files
+debug.log
+
+# Misc
+.cache/
